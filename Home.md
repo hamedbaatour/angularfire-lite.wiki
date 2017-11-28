@@ -1,1 +1,3 @@
-Welcome to the angularfire-lite wiki!
+Welcome to the AngularFire Lite wiki!
+currently, docs are in progress...
+🚧 ⚠️ 🚧 
