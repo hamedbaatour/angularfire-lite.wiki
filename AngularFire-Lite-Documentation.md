@@ -9,7 +9,7 @@
 ---
 ### 💾   Storage: &nbsp;  &nbsp;[&nbsp;Here&nbsp;](https://github.com/hamedbaatour/angularfire-lite/wiki/Storage-API)  
 ---
-### 📁  Realtime Database: &nbsp;  &nbsp;[&nbsp;Here&nbsp;](https://github.com/hamedbaatour/angularfire-lite/wiki/Realtime-Database-API)  
+### 📁  Realtime Database:&nbsp;[&nbsp;Here&nbsp;](https://github.com/hamedbaatour/angularfire-lite/wiki/Realtime-Database-API)  
 ---
 ### ☁️  Cloud Messaging: &nbsp;  &nbsp;[&nbsp;Here&nbsp;](https://github.com/hamedbaatour/angularfire-lite/wiki/Could-Messaging-API)  
 ---
