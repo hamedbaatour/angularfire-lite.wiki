@@ -10,7 +10,7 @@
 
 <p align="center">
 <a href="https://github.com/hamedbaatour/angularfire-lite/wiki/Firestore-API">
-<img src="https://cdn.rawgit.com/hamedbaatour/e2eac641a3a1f434c56ec87bc8ef0f68/raw/0e9878036aa1db8c846caeb1c829d13b57731a6c/auth%2520next%2520button.svg" alt="AngularFire Lite Go To Firestore Docs" width="250" />
+<img src="https://cdn.rawgit.com/hamedbaatour/e2eac641a3a1f434c56ec87bc8ef0f68/raw/0e9878036aa1db8c846caeb1c829d13b57731a6c/auth%2520next%2520button.svg" alt="AngularFire Lite Go To Firestore Docs" width="200" />
 </a>
 </p>
 
